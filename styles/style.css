@@ -1,5 +1,28 @@
-/* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
-
 .page {
-  /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+    color: var(--text-color);
+    font-family: var(--font-family);
+    font-size: var(--font-size);
+    line-height: var(--line-height);
+    background-color: var(--page-background-color);
+    background-image: var(--page-background-image);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.decorated-zone {
+    position: relative;
+}
+
+.header,
+.footer {
+    padding: var(--page-padding);
+    block-size: 100vh;
+    min-block-size: 668px;
+}
+
+.header {
+    display: grid;
+    grid-template-rows: 1fr min-content 1fr;
 }
