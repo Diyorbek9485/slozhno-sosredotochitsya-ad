@@ -75,3 +75,57 @@
 .header__title {
     text-shadow: 4px 4px 0 var(--accent-color);
 }
+.title-decor {
+    background-color: var(--accent-color);
+    color: var(--title-color);
+}
+
+.header__description {
+    justify-self: end;
+    align-self: center;
+    font-weight: 700;
+}
+
+.header__rec {
+    position: absolute;
+    inset-block-start: var(--page-padding);
+    inset-inline-end: calc(var(--page-padding) + 9px);
+    display: var(--rec-display);
+    align-items: center;
+    gap: 10px;
+    color: var(--interface-color);
+    line-height: 25px;
+}
+
+.header__rec::after {
+    content: '';
+    inline-size: 9px;
+    block-size: 9px;
+    border-radius: 50%;
+    background-color: currentColor;
+    box-shadow: 0 0 4px 2px currentColor;
+}
+
+.decorated-zone::before,
+.decorated-zone::after {
+    content: '';
+    position: absolute;
+    inline-size: 25px;
+    block-size: 25px;
+    color: var(--interface-color);
+    pointer-events: none;
+}
+
+.decorated-zone::before {
+    inset-block-start: var(--page-padding);
+    inset-inline-end: var(--page-padding);
+    border-block-start: 1px solid currentColor;
+    border-inline-end: 1px solid currentColor;
+}
+
+.decorated-zone::after {
+    inset-block-end: var(--page-padding);
+    inset-inline-start: var(--page-padding);
+    border-block-end: 1px solid currentColor;
+    border-inline-start: 1px solid currentColor;
+}
