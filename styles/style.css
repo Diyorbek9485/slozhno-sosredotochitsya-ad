@@ -26,3 +26,52 @@
     display: grid;
     grid-template-rows: 1fr min-content 1fr;
 }
+.header__theme-menu {
+    justify-self: end;
+    align-self: center;
+}
+
+.header__theme-menu-list {
+    display: grid;
+    gap: 10px;
+}
+
+.header__theme-menu-button {
+    display: block;
+    padding: 3px 12px;
+    border: 1px solid transparent;
+    background-color: transparent;
+    color: var(--interface-color);
+    line-height: 1;
+    text-transform: lowercase;
+    cursor: pointer;
+}
+
+.header__theme-menu-button:hover {
+    border-color: var(--accent-color-hover);
+}
+
+.header__theme-menu-button:focus {
+    outline: none;
+}
+
+.header__theme-menu-button:focus-visible {
+    border-block-end-color: var(--interface-color);
+}
+
+.header__theme-menu-button_active {
+    border-color: var(--interface-color);
+    pointer-events: none;
+}
+
+.header__title,
+.footer__title {
+    color: var(--heading-color);
+    font-size: var(--heading-font-size);
+    font-weight: 700;
+    line-height: 0.825;
+}
+
+.header__title {
+    text-shadow: 4px 4px 0 var(--accent-color);
+}
