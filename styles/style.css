@@ -284,3 +284,31 @@
         grid-area: street;
     }
 }
+@media (width >= 1024px) {
+    .header,
+    .footer {
+        min-block-size: 768px;
+    }
+
+    .header__theme-menu {
+        justify-self: center;
+        align-self: start;
+    }
+
+    .header__theme-menu-list {
+        grid-auto-flow: column;
+    }
+
+    .content__section {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .content__section_type_reasons .content__articles,
+    .content__section_type_tips .content__tips {
+        grid-column: 2 / -1;
+    }
+
+    .content__section_type_factors .content__articles {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
