@@ -26,6 +26,7 @@
     display: grid;
     grid-template-rows: 1fr min-content 1fr;
 }
+
 .header__theme-menu {
     justify-self: end;
     align-self: center;
@@ -75,6 +76,7 @@
 .header__title {
     text-shadow: 4px 4px 0 var(--accent-color);
 }
+
 .title-decor {
     background-color: var(--accent-color);
     color: var(--title-color);
@@ -129,6 +131,7 @@
     border-block-end: 1px solid currentColor;
     border-inline-start: 1px solid currentColor;
 }
+
 .content {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -184,6 +187,7 @@
 .content__text {
     overflow-wrap: break-word;
 }
+
 .gallery {
     display: grid;
     gap: var(--gallery-gap);
@@ -284,6 +288,7 @@
         grid-area: street;
     }
 }
+
 @media (width >= 1024px) {
     .header,
     .footer {
